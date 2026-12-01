@@ -9,8 +9,11 @@ def main():
     for red in range(4):
         for green in range(4):
             for blue in range(4):
-                print("\033[38;2;{};{};{}m{} \033[38;2;255;255;255m".format(red, green, blue, "RGB({}, {}, {})".format(red, green, blue)))
-
+                print(
+                    "\033[38;2;{};{};{}m{} \033[38;2;255;255;255m".format(
+                        red, green, blue, "RGB({}, {}, {})".format(red, green, blue)
+                    )
+                )
 
 
 if __name__ == "__main__":
